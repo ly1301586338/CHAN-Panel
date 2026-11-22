@@ -30,7 +30,7 @@ jobs:
 
       # 4. 安装 Android 37 SDK
       - name: Install Android SDK
-        run: sdkmanager "platforms;android-37"
+        run: sdkmanager "platforms;android-37.0"
 
       # 5. 编译 Debug APK
       # 项目没有 gradlew，使用作者提供的 Wrapper JAR
